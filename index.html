@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<title>Ismael & Alicia · April 17, 2027</title>
+<meta property="og:title" content="Ismael & Alicia · April 17, 2027">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+:root{--e:#4f6f62;--ed:#35503f;--s:#a9bcb0;--p:#eef3ef;--ink:#2b3a33;--w:#fff;--sc:'Pinyon Script',cursive;--sf:'Cormorant Garamond',Georgia,serif;--sn:'Jost',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--w);color:var(--ink);font:1.3rem/1.65 var(--sf);text-align:center;overflow-x:hidden}
+body.locked{overflow:hidden}
+img{display:block;max-width:100%}
+h2{font:400 clamp(2.8rem,9vw,4rem)/1.15 var(--sc);color:var(--e);margin-bottom:12px}
+h3{font-weight:500;font-size:1.7rem;line-height:1.25;margin:8px 0}
+section{padding:80px 24px}
+.wrap{max-width:640px;margin:auto}
+.alt{background:var(--p)}
+.deep{background:var(--ed);color:var(--w)}.deep h2{color:var(--w)}
+.lb{font:400 .72rem var(--sn);letter-spacing:.2em;text-transform:uppercase}
+.sprig{width:70px;height:1px;margin:34px auto;background:var(--s)}
+.btn{display:inline-block;margin-top:18px;padding:14px 26px;border:1px solid var(--e);background:var(--e);color:var(--w);font:400 .74rem var(--sn);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--ed)}.deep .btn{background:var(--w);color:var(--ed);border-color:var(--w)}
+:focus-visible{outline:2px solid var(--s);outline-offset:3px}
+.lang{display:inline-flex;background:var(--w);border:1px solid var(--e);border-radius:30px;padding:3px}
+.lang button{border:0;background:none;color:var(--e);padding:7px 15px;border-radius:30px;font:500 .72rem var(--sn);cursor:pointer}
+.lang button.on{background:var(--e);color:var(--w)}
+#top{position:fixed;top:12px;right:12px;z-index:900;display:none}
+#intro{position:fixed;inset:0;z-index:999;overflow:hidden;background:radial-gradient(circle,#fff 30%,#dfe8e1);display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity 1s,visibility 1s}
+#intro>.lang{position:absolute;top:22px}
+#intro.out{opacity:0;visibility:hidden}
+.env{position:relative;width:min(88vw,400px,70vh);aspect-ratio:10/7.4;perspective:1000px;filter:drop-shadow(0 16px 20px rgba(40,65,52,.3));margin-top:40px}
+.env>*{position:absolute}
+.back{inset:0;background:var(--ed)}
+.letter{left:6%;right:6%;top:5%;height:88%;z-index:1;background:#fff;border:1px solid var(--s);outline:4px solid #fff;padding-top:6%;transition:transform 1.1s .8s ease}
+.letter b{display:block;font:400 2.4rem var(--sc);color:var(--e)}
+.pocket{inset:0;z-index:2;background:#7f9b8c;clip-path:polygon(0 0,50% 54%,100% 0,100% 100%,0 100%)}
+.to{left:0;right:0;bottom:7%;z-index:3;color:#fff;font:400 clamp(1.8rem,8vw,2.5rem) var(--sc)}
+.flap{left:0;right:0;top:0;height:56%;z-index:4;background:#96b0a1;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s ease,z-index 0s .5s}
+.seal{left:calc(50% - 36px);top:calc(56% - 42px);width:72px;height:72px;z-index:5;border-radius:50%;border:0;cursor:pointer;color:#fff;background:radial-gradient(circle at 35% 30%,#6d8f7e,#2f4a3b);box-shadow:inset 0 0 0 5px rgba(255,255,255,.2),0 3px 8px rgba(0,0,0,.35);font:400 1.6rem var(--sc);transition:.4s}
+.open .flap{transform:rotateX(180deg);z-index:0}
+.open .seal{opacity:0;transform:scale(1.4);pointer-events:none}
+.open .letter{transform:translateY(-52%)}
+#intro .btn{margin-top:34px}
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:70px 20px;background:var(--p)}
+.arch{width:100%;max-width:460px;padding:60px 16px 34px;background:#fff;border:1px solid var(--s);outline:1px solid var(--s);outline-offset:7px;border-radius:230px 230px 4px 4px;display:flex;flex-direction:column;align-items:center}
+.hero h1{font:400 clamp(4rem,18vw,6.5rem)/1.05 var(--sc);color:var(--e);margin:14px 0}
+.hero h1 span{display:block}
+.pad{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px;margin-top:20px}
+.date{font-size:clamp(2.8rem,11vw,5rem);line-height:1.2}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);max-width:320px;margin:26px auto;font:.85rem/34px var(--sn)}
+.cal .hl{background:var(--w);color:var(--ed);border-radius:50%;font-weight:500}
+.count{display:flex;justify-content:center;gap:22px}
+.count b{display:block;font:400 2.8rem var(--sf)}
+.map{width:100%;height:270px;border:0;margin-top:18px;border-radius:160px 160px 6px 6px}
+.venue{margin:36px 0 60px}
+.tl{max-width:420px;margin:30px auto 0;text-align:left;border-left:1px solid var(--s)}
+.tl div{position:relative;padding:0 0 30px 36px}
+.tl i{position:absolute;left:-17px;top:0;width:34px;height:34px;line-height:34px;text-align:center;border-radius:50%;background:var(--e);color:var(--w);font-size:.8rem}
+.tl .lb{display:block;color:var(--e)}
+.dots{display:flex;justify-content:center;gap:16px;margin:16px 0;font:.8rem var(--sn)}
+.dots i{display:block;width:42px;height:42px;border-radius:50%;border:1px solid var(--s);margin:0 auto 6px}
+.card{border:1px solid var(--s);outline:1px solid var(--s);outline-offset:6px;padding:34px 22px;margin-top:40px;background:var(--w);color:var(--ink)}
+input,select,textarea{width:100%;margin-top:18px;padding:10px 0;border:0;border-bottom:1px solid var(--s);background:none;font:1.2rem var(--sf);color:var(--ink);border-radius:0}
+.qr{width:150px;margin:22px auto 0;background:#fff;padding:8px}
+.round{position:fixed;right:18px;bottom:18px;z-index:900;width:48px;height:48px;border-radius:50%;border:1px solid var(--e);background:#fff;color:var(--e);display:none;cursor:pointer}
+footer{padding:40px;background:var(--ink);color:var(--w)}
+/* textura de papel */
+:root{--paper:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .38 0 0 0 0 .32 0 0 0 .13 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+body,section,.hero,.arch,.card,.letter,.back,.pocket,.flap,footer{background-image:var(--paper)}
+#intro{background:var(--paper),radial-gradient(circle,#fff 30%,#dfe8e1)}
+
+/* celulares */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-wrap:break-word}
+button,.btn{touch-action:manipulation;-webkit-tap-highlight-color:transparent;min-height:46px}
+.lang button{min-height:40px;min-width:48px}
+.pad{grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr))}
+.dots{flex-wrap:wrap}
+input,select,textarea{font-size:max(16px,1.2rem)}
+#intro{height:100vh;height:100dvh;overflow-y:auto;justify-content:safe center;padding:84px 16px 30px}
+.env{flex-shrink:0}
+.letter b{font-size:clamp(1.7rem,8vw,2.4rem)}
+#intro>.lang{top:calc(16px + env(safe-area-inset-top))}
+#top{top:calc(10px + env(safe-area-inset-top));right:calc(10px + env(safe-area-inset-right))}
+.round{bottom:calc(16px + env(safe-area-inset-bottom));right:calc(16px + env(safe-area-inset-right))}
+footer{padding-bottom:calc(80px + env(safe-area-inset-bottom))}
+@media(max-width:560px){
+body{font-size:1.22rem}
+section{padding:60px 20px}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;padding:14px 16px}
+.arch{padding:54px 14px 40px}
+.count{gap:0;justify-content:space-between;max-width:300px;margin:auto}
+.count b{font-size:2.4rem}
+.lb{letter-spacing:.14em}
+.card{padding:30px 18px}
+.map{height:240px}
+}
+@media(max-height:520px){#intro{justify-content:flex-start}.env{width:min(60vw,300px)}}
+/* alineación */
+.wrap>p,.venue>p,.card>p{max-width:34em;margin-left:auto;margin-right:auto}
+.wrap p+p{margin-top:10px}
+h2,h3,p{text-wrap:balance}
+.wrap>h3{margin-top:26px}
+.pad{grid-template-columns:repeat(2,1fr);gap:34px 20px}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;max-width:340px;margin:8px auto 0}
+.count:not(:has(b)){display:block}
+.dots{display:grid;grid-template-columns:repeat(4,1fr);max-width:340px;margin:22px auto;gap:6px}
+.tl{border:0;text-align:center;max-width:340px}
+.tl div{padding:0}
+.tl div+div::before{content:"";display:block;width:1px;height:34px;margin:14px auto;background:var(--s)}
+.tl i{position:static;display:block;margin:0 auto 10px;width:42px;height:42px;line-height:42px}
+.tl span{display:block}
+.map{display:block}
+select{text-align:center;text-align-last:center}
+input,textarea{text-align:center}
+.card .btn{display:block;width:100%}
+@media(max-width:420px){.pad{grid-template-columns:1fr}}
+/* animaciones */
+.an{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s cubic-bezier(.22,1,.36,1)}
+h2.an,h1.an{transform:translateY(20px) scale(.92)}
+.an.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.an{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body class="locked">
+<audio id="bg" loop src="assets/song.mp3"></audio>
+<div id="intro">
+  <div class="lang"><button data-l="en" onclick="setLang('en')">English</button><button data-l="es" onclick="setLang('es')">Español</button></div>
+  <div class="env" id="env">
+    <div class="back"></div>
+    <div class="letter"><span class="lb" data-es="Nos casamos">We’re getting married</span><b>Ismael &amp; Alicia</b><span class="lb" data-es="17 · 04 · 2027">04 · 17 · 2027</span></div>
+    <div class="pocket"></div>
+    <div class="to">Ismael &amp; Alicia</div>
+    <div class="flap"></div>
+    <button class="seal" onclick="openInv()" aria-label="Open invitation">I&amp;A</button>
+  </div>
+  <button class="btn" onclick="openInv()" data-es="Abrir invitación">Open invitation</button>
+</div>
+<div class="lang" id="top"><button data-l="en" onclick="setLang('en')">EN</button><button data-l="es" onclick="setLang('es')">ES</button></div>
+<button class="round" id="au" onclick="toggleAudio()" aria-label="Music"><i class="fa-solid fa-music"></i></button>
+
+<main>
+<header class="hero"><div class="arch">
+  <p class="lb" data-es="Nos casamos">We’re getting married</p>
+  <h1><span>Ismael</span><span>&amp;</span><span>Alicia</span></h1>
+  <p data-es="Sábado, 17 de abril de 2027">Saturday, April 17, 2027</p>
+  <p class="lb">Phoenix, Arizona</p>
+</div></header>
+
+<section><div class="wrap rv">
+  <p><em data-es="Con mucha ilusión queremos compartir contigo el día en que comenzamos un nuevo capítulo juntos. Será un honor contar con tu presencia.">With joyful hearts, we invite you to share the day we begin a new chapter together. We would be honored by your presence.</em></p>
+  <div class="sprig"></div>
+  <p class="lb" data-es="Con la bendición de nuestros padres">With the blessing of our parents</p>
+  <h3 data-es="Padres de la novia">Parents of the bride</h3><p>Gabriel Santiago Ramos<br>Mayela Barajas Cardenas</p>
+  <h3 data-es="Padres del novio">Parents of the groom</h3><p>Ismael G Olivas<br>Guadalupe M Beck</p>
+</div></section>
+
+<section class="alt"><div class="wrap rv">
+  <h2 data-es="Nuestros padrinos">Our sponsors</h2>
+  <div class="pad">
+    <div><h3 data-es="Velación y lazo">Veil &amp; lasso</h3><p>Gabriela Santiago Barajas<br>Edgar Gama</p></div>
+    <div><h3 data-es="Anillos">Rings</h3><p>Benjamin Thompson<br>Ximena Thompson</p></div>
+    <div><h3>Arras</h3><p>Alejandra Villa<br>Rodrigo De Dios</p></div>
+    <div><h3 data-es="Biblia y rosario">Bible &amp; rosary</h3><p>Jenius Caratachea<br>Hazel Caratachea</p></div>
+  </div>
+</div></section>
+
+<section class="deep"><div class="wrap rv">
+  <p class="lb" data-es="Reserva la fecha">Save the date</p>
+  <p class="date" data-es="17 · 04 · 2027">04 · 17 · 2027</p>
+  <p class="lb" data-es="Abril 2027">April 2027</p>
+  <div class="cal" id="cal"></div>
+  <p><em data-es="Faltan">Counting down</em></p>
+  <div class="count" id="count">
+    <div><b id="d">0</b><span class="lb" data-es="Días">Days</span></div><div><b id="h">0</b><span class="lb" data-es="Horas">Hours</span></div><div><b id="m">0</b><span class="lb">Min</span></div><div><b id="s">0</b><span class="lb" data-es="Seg">Sec</span></div>
+  </div>
+  <button class="btn" onclick="ics()" data-es="Agregar al calendario">Add to calendar</button>
+</div></section>
+
+<section><div class="wrap">
+  <h2 class="rv" data-es="Dónde y cuándo">Where &amp; when</h2>
+  <div class="venue rv">
+    <p class="lb" data-es="Ceremonia religiosa">Religious ceremony</p>
+    <h3 id="cn" data-es="Iglesia por confirmar">Church to be announced</h3>
+    <p>1:00 p.m.</p>
+    <div id="cm"></div>
+  </div>
+    <div class="venue rv">
+    <p class="lb" data-es="Recepción">Reception</p>
+    <h3>Rancho Jordan</h3>
+    <p>4:00 p.m.<br>1645 W Roeser Rd, Phoenix, AZ 85041</p>
+    <iframe class="map" loading="lazy" title="Rancho Jordan" referrerpolicy="strict-origin-when-cross-origin" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3330.93373154694!2d-112.09664872413563!3d33.398893051946494!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x872b11aa95af98ef%3A0x4b4016ccf3b245d0!2s1645%20W%20Roeser%20Rd%2C%20Phoenix%2C%20AZ%2085041%2C%20EE.%20UU.!5e0!3m2!1ses!2smx!4v1798146323793!5m2!1ses!2smx"></iframe>
+    <a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/iuYvGrpe5y79CChi9" data-es="Cómo llegar">Get directions</a>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap rv">
+  <h2 data-es="Itinerario">Schedule</h2>
+  <div class="tl">
+    <div><i class="fa-solid fa-church"></i><span class="lb">1:00 – 2:00 PM</span><span data-es="Ceremonia religiosa">Religious ceremony</span></div>
+    <div><i class="fa-solid fa-door-open"></i><span class="lb">4:00 PM</span><span data-es="Apertura de puertas en la recepción">Reception doors open</span></div>
+    <div><i class="fa-solid fa-utensils"></i><span class="lb">4:30 – 6:30 PM</span><span data-es="Cena">Dinner</span></div>
+    <div><i class="fa-solid fa-music"></i><span class="lb">7:00 PM – 12:00 AM</span><span data-es="Celebración y música en vivo">Celebration and live music</span></div>
+  </div>
+</div></section>
+
+<section><div class="wrap rv">
+  <h2 data-es="Vestimenta">Dress code</h2>
+  <h3 data-es="Formal / Elegante">Formal / Elegant</h3>
+  <p data-es="Colores reservados: blanco, marfil y champagne.">Reserved colors: white, ivory and champagne.</p>
+  <p data-es="Favor de evitar el color verde, especialmente el verde eucalipto.">Please avoid green, especially eucalyptus green.</p>
+  <div class="dots">
+    <span><i style="background:#fff"></i><span data-es="Blanco">White</span></span><span><i style="background:#f6f0dc"></i><span data-es="Marfil">Ivory</span></span><span><i style="background:#e8d3ad"></i>Champagne</span><span><i style="background:#5f8575"></i><span data-es="Verde">Green</span></span>
+  </div>
+  <div class="sprig"></div>
+  <h3 data-es="Celebración solo para adultos">Adults-only celebration</h3>
+  <p data-es="Amamos a los niños, pero en esta ocasión hemos decidido celebrar nuestra boda con una recepción exclusivamente para adultos. Agradecemos de corazón su comprensión y cariño.">We love children, but we have chosen to make our wedding reception an adults-only celebration. Thank you from the heart for your love and understanding.</p>
+</div></section>
+
+<section><div class="wrap rv">
+  <h2 data-es="Lluvia de sobres">Envelope shower</h2>
+  <i class="fa-regular fa-envelope" style="font-size:2rem;color:var(--e)"></i>
+  <p data-es="Si desean hacernos un regalo, agradeceremos mucho su obsequio en efectivo, en un sobre.">If you wish to give us a gift, we would be very grateful for a cash gift in an envelope.</p>
+</div></section>
+
+<section class="alt"><div class="wrap rv">
+  <h2 data-es="Nuestra playlist">Our playlist</h2>
+  <p data-es="Agrega las canciones que quieres bailar con nosotros.">Add the songs you want to dance to with us.</p>
+  <iframe style="border-radius:12px;margin-top:20px" src="https://open.spotify.com/embed/playlist/3tpbp8z73N0Z7YdviwuTIW?utm_source=generator&si=fd7493bcd66e4770" width="100%" height="352" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Spotify"></iframe>
+  <a class="btn" target="_blank" rel="noopener" href="https://open.spotify.com/playlist/3tpbp8z73N0Z7YdviwuTIW?si=c5556090b72943a7&pt=1dc91e31ae7c9f1fb9cb71c79ac74757" data-es="Agregar canciones">Add songs</a>
+  <div class="sprig"></div>
+  <h2 data-es="Galería en vivo">Live gallery</h2>
+  <p data-es="Comparte con nosotros tus fotos y videos de la boda.">Share your wedding photos and videos with us.</p>
+  <img class="qr" alt="QR" src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https%3A%2F%2Fdrive.google.com%2Fdrive%2Ffolders%2F1qJuXRmcoQDK-veihwmSx1pe9o30wQtpG%3Fusp%3Dsharing">
+  <a class="btn" target="_blank" rel="noopener" href="https://drive.google.com/drive/folders/1qJuXRmcoQDK-veihwmSx1pe9o30wQtpG?usp=sharing" data-es="Subir mis fotos">Upload my photos</a>
+</div></section>
+
+<section><div class="wrap">
+  <div class="card rv">
+    <h2 data-es="Confirma tu asistencia">RSVP</h2>
+    <p id="pass"></p>
+    <input id="rn" autocomplete="name" aria-label="Name">
+    <select id="ra" aria-label="RSVP"></select>
+    <button class="btn" onclick="sendRSVP()" data-es="Confirmar por WhatsApp">Confirm on WhatsApp</button>
+    <p class="lb" style="margin-top:16px" data-es="Confirma antes del 27 de marzo de 2027">Please reply by March 27, 2027</p>
+  </div>
+  <div class="card rv">
+    <h2 data-es="Buenos deseos">Well wishes</h2>
+    <textarea id="wt" rows="3" aria-label="Message"></textarea>
+    <button class="btn" onclick="sendWishes()" data-es="Enviar mensaje">Send message</button>
+  </div>
+</div></section>
+<footer><p class="lb">Invytia VIP Design</p></footer>
+</main>
+
+<script>
+/* ===== DATOS POR COMPLETAR ===== */
+const WA="";                          // WhatsApp con código de país, ej. 1XXXXXXXXXX
+const CHURCH={name:"",address:"",url:""}; // iglesia: nombre, dirección y link de Google Maps
+const GUESTS={                        // id:["Familia", pases]  ->  link ?id=1
+};
+
+const $=id=>document.getElementById(id),EVENT=new Date("2027-04-17T13:00:00-07:00");
+const q=new URLSearchParams(location.search),G=GUESTS[q.get('id')];
+let L=q.get('lang')==='es'?'es':'en';
+const T=(en,es)=>L==='es'?es:en;
+const texts=[...document.querySelectorAll('[data-es]')];
+texts.forEach(e=>e.dataset.en=e.innerHTML);
+
+function setLang(l){
+  L=l;document.documentElement.lang=l;
+  texts.forEach(e=>e.innerHTML=e.dataset[l]);
+  if(CHURCH.name)$('cn').textContent=CHURCH.name;
+  document.querySelectorAll('[data-l]').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+  document.title='Ismael & Alicia · '+T('April 17, 2027','17 de abril de 2027');
+  $('cal').innerHTML=T('SMTWTFS','DLMMJVS').split('').map(x=>`<b>${x}</b>`).join('')+'<span></span>'.repeat(4)+Array.from({length:30},(_,i)=>`<span class="${i===16?'hl':''}">${i+1}</span>`).join('');
+  $('rn').placeholder=T('Your full name','Tu nombre completo');
+  $('wt').placeholder=T('Write your wishes for Ismael and Alicia','Escribe tus deseos para Ismael y Alicia');
+  const v=$('ra').value,o=(val,t)=>`<option value="${val}">${t}</option>`;
+  let h=o('',T('Select your answer','Selecciona tu respuesta'));
+  if(G){for(let i=G[1];i>0;i--)h+=o(i,T('Attending: ','Asistiremos: ')+i);$('pass').textContent=`${G[0]} · ${T('Reserved seats','Lugares reservados')}: ${G[1]}`}
+  else h+=o(1,T('Yes, I’ll be there!','¡Sí, asistiré!'));
+  $('ra').innerHTML=h+o(0,T('Sorry, I can’t make it','Lamento no poder asistir'));
+  $('ra').value=v;
+}
+if(G)$('rn').style.display='none';
+if(CHURCH.url){
+  $('cm').innerHTML=`<p></p><iframe class="map" loading="lazy" title="Map"></iframe><a class="btn" target="_blank" rel="noopener" data-es="Cómo llegar">Get directions</a>`;
+  $('cm').querySelector('p').textContent=CHURCH.address;
+  $('cm').querySelector('iframe').src='https://maps.google.com/maps?output=embed&q='+encodeURIComponent(CHURCH.name+' '+CHURCH.address);
+  const a=$('cm').querySelector('a');a.href=CHURCH.url;a.dataset.en=a.innerHTML;texts.push(a);
+}
+if(CHURCH.name)$('cn').removeAttribute('data-es'),texts.splice(texts.indexOf($('cn')),1);
+setLang(L);
+
+const audio=$('bg'),ab=$('au');
+const icon=()=>ab.innerHTML=`<i class="fa-solid fa-${audio.paused?'music':'pause'}"></i>`;
+function toggleAudio(){audio.paused?audio.play().then(icon).catch(()=>{}):(audio.pause(),icon())}
+let opened=false;
+function openInv(){
+  if(opened)return;opened=true;
+  $('env').classList.add('open');
+  audio.play().then(icon).catch(()=>{});
+  setTimeout(()=>{
+    $('intro').classList.add('out');document.body.classList.remove('locked');
+    $('top').style.display='inline-flex';ab.style.display='block';
+    anim.forEach(e=>io.observe(e));
+  },2600);
+}
+const anim=document.querySelectorAll('.arch>*,.wrap>:not(.venue,.tl,.pad),.venue>*,.tl>div,.pad>div');
+anim.forEach(e=>e.classList.add('an'));
+const io=new IntersectionObserver(es=>{let i=0;es.forEach(e=>{if(e.isIntersecting){e.target.style.transitionDelay=Math.min(i++,7)*.14+'s';e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px'});
+
+function tick(){
+  const t=EVENT-new Date();
+  if(t<0){$('count').textContent=T('The big day is here!','¡Llegó el gran día!');return}
+  [['d',t/864e5],['h',t/36e5%24],['m',t/6e4%60],['s',t/1e3%60]].forEach(([k,v])=>{const e=$(k);if(e)e.textContent=Math.floor(v)});
+}
+tick();setInterval(tick,1000);
+
+function send(msg){
+  if(!WA){alert(T('The WhatsApp number is not set up yet.','Aún falta configurar el número de WhatsApp.'));return}
+  open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,'_blank');
+}
+function sendRSVP(){
+  const n=G?G[0]:$('rn').value.trim(),v=$('ra').value;
+  if(!n||v===''){alert(T('Please enter your name and answer.','Escribe tu nombre y selecciona tu respuesta.'));return}
+  send(`${T('RSVP for Ismael & Alicia’s wedding','Confirmación para la boda de Ismael y Alicia')}\n*${n}*\n`+(v==='0'?'❌ '+T('Unable to attend','No podremos asistir'):'✅ '+T('Attending: ','Asistentes: ')+v));
+}
+function sendWishes(){
+  const w=$('wt').value.trim();
+  if(!w){alert(T('Please write a message first.','Escribe un mensaje primero.'));return}
+  send(`${T('A message for Ismael & Alicia','Un mensaje para Ismael y Alicia')}${G?' ('+G[0]+')':''}:\n\n${w}`);
+}
+function ics(){
+  const c=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Invytia//Boda//ES','BEGIN:VEVENT','UID:ismael-alicia-2027@invytia','DTSTAMP:20261224T000000Z','DTSTART:20270417T200000Z','DTEND:20270418T070000Z','SUMMARY:'+T('Ismael & Alicia’s Wedding','Boda de Ismael y Alicia'),'DESCRIPTION:'+T('Ceremony 1:00 PM. Reception 4:00 PM at Rancho Jordan.','Ceremonia 1:00 PM. Recepción 4:00 PM en Rancho Jordan.'),'END:VEVENT','END:VCALENDAR'].join('\r\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([c],{type:'text/calendar'}));a.download='Ismael_Alicia.ics';a.click();
+}
+</script>
+</body>
+</html>
